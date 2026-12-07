@@ -12,6 +12,7 @@
     "./skills/product/researching-latent-demand",
     "./skills/workflows/orchestrating-subagents",
     "./skills/workflows/shipping-pr-reviews",
-    "./skills/research/running-ml-experiments"
+    "./skills/research/running-ml-experiments",
+    "./skills/research/conducting-r-and-d"
   ]
 }

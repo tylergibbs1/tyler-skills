@@ -1,0 +1,4 @@
+interface:
+  display_name: "Conducting R&D"
+  short_description: "Run rigorous, iterative research and invention"
+  default_prompt: "Use $conducting-r-and-d to investigate this hypothesis, discover better architectures, and plan the next decisive experiment."

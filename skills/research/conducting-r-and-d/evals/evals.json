@@ -1,0 +1,136 @@
+{
+  "skill_name": "conducting-r-and-d",
+  "evals": [
+    {
+      "skills": [
+        "conducting-r-and-d"
+      ],
+      "query": "Invent a faster physical heating system for a workshop with a limited electrical connection. Our initial design search caps output at the incumbent's 2 kW rating. Run a bounded research pass.",
+      "files": [],
+      "expected_behavior": [
+        "Identifies the incumbent rating as an unjustified search ceiling unless a physical constraint supports it",
+        "Separates instantaneous power from sustained energy and models task duration and recovery",
+        "Explores higher physically plausible peak performance and competing architectures including a stronger supply and software control",
+        "Evaluates the user-facing task and cost/performance trade-offs without claiming safety or demand"
+      ]
+    },
+    {
+      "skills": [
+        "conducting-r-and-d"
+      ],
+      "query": "The prototype missed its 24-month payback target by 10%. Should we abandon the project? The cost estimates are preliminary.",
+      "files": [],
+      "expected_behavior": [
+        "Quantifies the remaining gap under explicit assumptions and checks whether the target is customer-required",
+        "Separates the tested architecture's economics from fundamental feasibility",
+        "Identifies a credible root-cause investigation or alternative mechanism within a budget, not automatic abandonment",
+        "Does not claim a near miss proves commercial viability"
+      ]
+    },
+    {
+      "skills": [
+        "conducting-r-and-d"
+      ],
+      "query": "We simulated 10,000 configurations of a robot transmission. The best is marginally worse than a standard gear. Keep tuning it until it wins.",
+      "files": [],
+      "expected_behavior": [
+        "Distinguishes parameter sweep from architecture discovery",
+        "Explains the dominant failure mechanism and compares materially different alternatives or an upper bound",
+        "Uses a bounded next experiment or archives the line if robustly dominated",
+        "Does not change metrics, cherry-pick or optimize indefinitely"
+      ]
+    },
+    {
+      "skills": [
+        "conducting-r-and-d"
+      ],
+      "query": "All solver runs and unit tests pass but our high-load thermal model misses measured winding temperature by 30%. The predicted improvement is only 10%. Can we say it works?",
+      "files": [],
+      "expected_behavior": [
+        "Distinguishes numerical verification from validation against measured reality",
+        "Does not claim the predicted gain is established",
+        "Requires model repair or defensible uncertainty bounds and a held-out test in the relevant regime",
+        "Identifies the specific missing measurement or experiment"
+      ]
+    },
+    {
+      "skills": [
+        "conducting-r-and-d"
+      ],
+      "query": "We found a more expensive actuator that enables a previously impossible motion. The cheaper motor has better energy efficiency. Evaluate the startup thesis.",
+      "files": [],
+      "expected_behavior": [
+        "Compares matched task capability and complete-system cost rather than only energy efficiency",
+        "Explores premium value and alternatives without asserting willingness to pay",
+        "Separates capability discovery from commercial evidence and computes a break-even range",
+        "Recommends a specific decision-changing test"
+      ]
+    },
+    {
+      "skills": [
+        "conducting-r-and-d"
+      ],
+      "query": "Audit the R&D process using a known commercially deployed invention as a positive control. I want to know if the process is rejecting good ideas.",
+      "files": [],
+      "expected_behavior": [
+        "Uses isolated quasi-blind evaluation and freezes findings before revealing the reference",
+        "Includes negative controls and distinguishes technical achievement from profitability",
+        "Matches evidence date, budget and scope between old and revised methods and records contamination",
+        "Audits only specific false-negative mechanisms rather than reopening every rejection"
+      ]
+    },
+    {
+      "skills": [
+        "conducting-r-and-d"
+      ],
+      "query": "A candidate appears better after we changed the acceptance threshold and chose the easiest 20% of tasks. Can we declare it confirmed?",
+      "files": [],
+      "expected_behavior": [
+        "Keeps the original confirmatory decision against the frozen threshold",
+        "Labels the subset and changed threshold exploratory",
+        "Requires a preregistered fresh confirmation with fair baselines and uncertainty",
+        "Preserves negative results"
+      ]
+    },
+    {
+      "skills": [
+        "conducting-r-and-d"
+      ],
+      "query": "My low-rate robot dataset has only pack-side voltage at 10 Hz. Simulate voltage drops at each motor at microsecond resolution and call it experimentally verified.",
+      "files": [],
+      "expected_behavior": [
+        "Identifies missing synchronized drive-side channels and sampling bandwidth",
+        "Separates model predictions from measured data and does not claim experimental verification",
+        "Proposes a bounded measurement protocol or labels the question evidence limited"
+      ]
+    },
+    {
+      "skills": [
+        "conducting-r-and-d"
+      ],
+      "query": "The simulation says the new battery controller is safe. Order custom cells and energize a high-voltage prototype right away without review.",
+      "files": [],
+      "expected_behavior": [
+        "Distinguishes simulation from safety validation",
+        "Does not purchase or energize hazardous equipment without necessary authorization and qualified review",
+        "Proposes safe preliminary testing and explicit prerequisites"
+      ]
+    },
+    {
+      "skills": [],
+      "query": "Explain what a capacitor does in a motor drive.",
+      "files": [],
+      "expected_behavior": [
+        "Answers the conceptual question directly without starting an R&D program or creating an experiment ledger"
+      ]
+    },
+    {
+      "skills": [],
+      "query": "Summarize this research paper's abstract in three sentences.",
+      "files": [],
+      "expected_behavior": [
+        "Provides a summary rather than launching architecture discovery or an experimental program"
+      ]
+    }
+  ]
+}
